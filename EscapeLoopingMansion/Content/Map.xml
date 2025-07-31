@@ -1,0 +1,134 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Rooms>
+  <Room name="Platos cellar" key="Always">
+    <Objects>
+      <Object name="Kitchen door" front="False" x="164" y="100" key="Always">
+        <Usages key="abe away">
+          <Usage value="0" name="Use" description="I am stuck and can't reach the door"/>
+          <Usage value="1" name="Use" description="I am stuck and can't reach the door"/>
+          <Usage value="2" name="Use" description="I am stuck and can't reach the door"/>
+          <Usage value="3" name="Use" description="The kitchen door took me to ... a balcony" room="balcony" front="True" sound="door"/>
+        </Usages> 
+      </Object>
+      <Object name="Your shadow" front="True" x="98" y="94" key="abe away" maxKey="4">
+        <Usages key="abe away">
+          <Usage value="0" name="Examine" description="This is me, I am stuck in a platonic ideal"/>
+          <Usage value="1" name="Examine" description="This is me, I am stuck in a platonic ideal"/>
+          <Usage value="2" name="Examine" description="This is me, I am stuck in a platonic ideal"/>
+          <Usage value="3" name="Examine" description="This is me, I am an Orangutan"/>
+        </Usages>
+      </Object>
+      <Object name="Magic lantern" front="False" x="224" y="100" key="always">
+        <Usages key="Always">
+          <Usage value="0" name="Examine" description="It is just hovering their, menacingly">
+          </Usage>
+        </Usages>
+      </Object>
+      <Object name="Your chained right arm" front="False" x="40" y="0" key="abe away" maxKey="4">
+        <Usages key="abe away">
+          <Usage value="0" name="Break" description="You broke the chain" sound="breakChain">
+            <NewKey key="abe away" value="1"/>
+          </Usage>
+          <Usage value="2" name="Break" description="You broke free" sound="breakChain">
+            <NewKey key="abe away" value="3"/>
+          </Usage>
+        </Usages>
+      </Object>
+      <Object name="Your chained left arm" front="False" x="300" y="0" key="abe away" maxKey="4">
+        <Usages key="abe away">
+          <Usage value="0" name="Break" description="You broke the chain" sound="breakChain">
+            <NewKey key="abe away" value="2"/>
+          </Usage>
+          <Usage value="1" name="Break" description="You broke free" sound="breakChain">
+            <NewKey key="abe away" value="3"/>
+          </Usage>
+        </Usages>
+      </Object>
+    </Objects>
+  </Room>
+  <Room name="balcony" key="Always">
+    <Objects>
+      <Object name="Talkative cat" front="True" x="224" y="172" key="always">
+        <Usages key="Cat speech">
+          <Usage value="0" name="Talk" description="Meow abe, to break the spell, to escape, smash the 4 magic eggs" sound="meow">
+            <NewKey key="Cat speech" value="1"/>
+          </Usage>
+          <Usage value="1" name="Talk" description="Meow, sometimes, the way forward is back" sound="meow">
+            <NewKey key="Cat speech" value="2"/>
+          </Usage>
+          <Usage value="2" name="Talk" description="Meow, and sometimes, the way back is not back" sound="meow">
+            <NewKey key="Cat speech" value="3"/>
+          </Usage>
+          <Usage value="3" name="Talk" description="Meow, maybe you should draw a map, with pen and paper, meow" sound="meow">
+            <NewKey key="Cat speech" value="0"/>
+          </Usage>
+        </Usages>
+      </Object>
+      <Object name="Door" front="False" x="88" y="64" key="Always">
+        <Usages key="Always">
+          <Usage value="0" name="Use" description="The door took you to the entrance" room="entrance" sound="door" front="True">
+            
+          </Usage>
+        </Usages>
+      </Object>
+    </Objects>
+  </Room>
+  <Room name="entrance" key="Always">
+    <Objects>
+      <Object name="Ballroom door" front="False" x="350" y="72" key="Always">
+        <Usages key="Always">
+          <Usage value="0" name="Use" description="The ballroom door took you ... back to the cellar" room="Platos cellar" front="True" sound="door">
+          </Usage>
+        </Usages>
+      </Object>
+      <Object name="Exit door" front="True" x="133" y="72" key="Always">
+        <Usages key="Always">
+          <Usage value="0" name="Use" description="The exit door took you to ... the Wizard's bedroom" room="wizards bedroom" front="True" sound="door">
+          </Usage>
+        </Usages>
+      </Object>
+      <Object name="Entrance stairs" front="True" x="322" y="133" key="Always">
+        <Usages key="Always">
+          <Usage value="0" name="Use" description="You walked up the stairs" room="upper entrance" front="True" sound="stairs">
+          </Usage>
+        </Usages>
+      </Object>
+    </Objects>
+  </Room>
+  <Room name="upper entrance" key="Always">
+    <Objects>
+      <Object name="upper stairs" front="False" x="145" y="190" key="Always">
+        <Usages key="Always">
+          <Usage value="0" name="Use" description="You walked down the stairs" room="entrance" front="false" sound="stairs">
+          </Usage>
+        </Usages>
+      </Object>
+      <Object name="balcony door" front="True" x="151" y="77" key="Always">
+        <Usages key="Always">
+          <Usage value="0" name="Use" description="The balcony door unhelpfully took you to the entrance" room="entrance" front="false" sound="door">
+          </Usage>
+        </Usages>
+      </Object>
+    </Objects>
+  </Room>
+  <Room name="wizards bedroom" key="Always">
+    <Objects>
+      <Object name="Door" front="False" x="186" y="106" key="Always">
+        <Usages key="Always">
+          <Usage value="0" name="Use" description="The door took you to the wizard's laboratory" room="wizards laboratory" sound="door" front="True">
+          </Usage>
+        </Usages>
+      </Object>
+    </Objects>
+  </Room>
+  <Room name="wizards laboratory" key="Always">
+    <Objects>
+      <Object name="Door" front="False" x="186" y="106" key="Always">
+        <Usages key="Always">
+          <Usage value="0" name="Use" description="The door took you to the entrance" room="entrance" sound="door" front="False">
+          </Usage>
+        </Usages>
+      </Object>
+    </Objects>
+  </Room>
+</Rooms>
