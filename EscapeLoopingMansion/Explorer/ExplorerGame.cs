@@ -199,7 +199,7 @@ public class ExplorerGame
 
         if (usage.Sound != null)
         {
-            Core.Audio.PlaySoundEffect(Sounds[usage.Sound]);
+            Core.Audio.PlaySoundEffect(Sounds[usage.Sound],1,0,0,false);
         }
         
         return usage.Description;

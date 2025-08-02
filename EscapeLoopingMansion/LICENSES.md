@@ -20,3 +20,15 @@ Content/sounds/meow.wav
 Author: tuberatanka on Freesound.org
 Source: https://freesound.org/people/tuberatanka/sounds/110011/
 License: Creative Commons 0
+
+Content/sounds/key.wav
+---------------------
+Author: LittleRobotSoundFactory on Freesound.org
+Source:https://freesound.org/people/LittleRobotSoundFactory/sounds/276208/
+License: Creative Commons 4
+
+Content/sounds/crack.wav
+---------------------
+Author: JustInvoke on Freesound.org
+Source: https://freesound.org/people/JustInvoke/sounds/446133/
+License: Creative Commons 4
