@@ -33,8 +33,12 @@ public class GameScene : Scene
 
     private string _infoText;
     
+    
+    private long milliseconds_taken ;
+    
     public override void Initialize()
     {
+        milliseconds_taken = 0;
         // LoadContent is called during base.Initialize().
         base.Initialize();
     }
@@ -57,6 +61,7 @@ public class GameScene : Scene
 
     public override void Update(GameTime gameTime)
     {
+        milliseconds_taken += gameTime.ElapsedGameTime.Milliseconds;
         _scale = MathF.Min(Core.GraphicsDevice.Viewport.Width / (float)_referenceTexture.Width,
             Core.GraphicsDevice.Viewport.Height / (float)_referenceTexture.Height);
 
@@ -80,6 +85,11 @@ public class GameScene : Scene
         {
             string result = _explorerGame.UseObject(_hoveredObject);
             _infoText = result;
+
+            if (_explorerGame.IsWon)
+            {
+                Core.ChangeScene(new WinScene(milliseconds_taken));
+            }
         }
         else
         if (Core.Input.Mouse.WasButtonJustPressed(MouseButton.Left))

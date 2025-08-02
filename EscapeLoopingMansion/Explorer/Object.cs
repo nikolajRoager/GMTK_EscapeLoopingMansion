@@ -82,7 +82,7 @@ public class Object
         spriteBatch.Draw(
             Images,
             new Vector2(X,Y)*scale,
-            ImageRectangles[imageId],
+            ImageRectangles[Math.Clamp(imageId,0,ImageRectangles.Count-1) ],
             Color.White,
             0,
             Vector2.Zero,

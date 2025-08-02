@@ -2,6 +2,7 @@ using System;
 using System.Collections.Generic;
 using System.IO;
 using System.Xml;
+using EscapeLoopingMansion.Scenes;
 using LibraryName;
 using Microsoft.Xna.Framework;
 using Microsoft.Xna.Framework.Audio;
@@ -14,6 +15,9 @@ public class ExplorerGame
 {
     public string CurrentRoom { get; set; }
     public bool LookingFront { get; set; } = true;
+
+
+    public bool IsWon { get; set; } = false;
 
     
     /// <summary>
@@ -34,6 +38,7 @@ public class ExplorerGame
     
     public ExplorerGame(Stream xmlStream, ContentManager content)
     {
+        
         Sounds = new Dictionary<string, SoundEffect>();
         Rooms = new Dictionary<string, Room>();
         KeyList = new Dictionary<string, int>();
@@ -200,6 +205,11 @@ public class ExplorerGame
         if (usage.Sound != null)
         {
             Core.Audio.PlaySoundEffect(Sounds[usage.Sound],1,0,0,false);
+        }
+
+        if (usage.Win)
+        {
+            IsWon = true;
         }
         
         return usage.Description;

@@ -620,6 +620,18 @@
 /processorParam:TextureFormat=Color
 /build:images/Platos_cellar0_front.png
 
+#begin images/red_egg_door.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255,0,255,255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:images/red_egg_door.png
+
 #begin images/red_magic_egg.png
 /importer:TextureImporter
 /processor:TextureProcessor
@@ -704,6 +716,18 @@
 /processorParam:TextureFormat=Color
 /build:images/tiny_gold_key.png
 
+#begin images/title.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255,0,255,255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:images/title.png
+
 #begin images/upper_entrance0_back.png
 /importer:TextureImporter
 /processor:TextureProcessor
@@ -739,6 +763,18 @@
 /processorParam:MakeSquare=False
 /processorParam:TextureFormat=Color
 /build:images/upper_stairs.png
+
+#begin images/win.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255,0,255,255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:images/win.png
 
 #begin images/wizards_bedroom0_back.png
 /importer:TextureImporter

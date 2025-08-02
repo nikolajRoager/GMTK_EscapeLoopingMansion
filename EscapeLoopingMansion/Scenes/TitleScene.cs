@@ -12,6 +12,7 @@ public class TitleScene : Scene
 {
     
     private SpriteFont _font;
+    private Texture2D _background;
     
     public override void Initialize()
     {
@@ -25,6 +26,7 @@ public class TitleScene : Scene
         
         //Load the fonts for the menu
         _font = Core.Content.Load<SpriteFont>("fonts/default");
+        _background = Core.Content.Load<Texture2D>("images/title");
     }
     
     public override void Update(GameTime gameTime)
@@ -43,7 +45,6 @@ public class TitleScene : Scene
         
         Core.SpriteBatch.Begin();
         
-        /*
         Core.SpriteBatch.Draw(
             _background,
             Vector2.Zero, 
@@ -56,9 +57,6 @@ public class TitleScene : Scene
             0.0f
         );
         
-        Core.SpriteBatch.DrawString(_titleFont, "Weltkreuzer", new Vector2(10, 10), Color.Yellow, 0.0f, Vector2.Zero, 1.0f, SpriteEffects.None, 1.0f);
-        */
-        Core.SpriteBatch.DrawString(_font, "Press Enter to start", new Vector2(60, 200), Color.Yellow, 0.0f, Vector2.Zero, 1.0f, SpriteEffects.None, 1.0f);
         
         Core.SpriteBatch.End();
     }

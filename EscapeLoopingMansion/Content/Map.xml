@@ -8,6 +8,7 @@
           <Usage value="1" name="Use" description="I am stuck and can't reach the door"/>
           <Usage value="2" name="Use" description="I am stuck and can't reach the door"/>
           <Usage value="3" name="Use" description="The kitchen door took me to ... a balcony" room="balcony" front="True" sound="door"/>
+          <Usage value="4" name="Use" description="The kitchen door took me to the kitchen" room="kitchen" front="True" sound="door"/>
         </Usages> 
       </Object>
       <Object name="Your shadow" front="True" x="98" y="94" key="abe away" maxKey="4">
@@ -60,7 +61,7 @@
             <NewKey key="Cat speech" value="3"/>
           </Usage>
           <Usage value="3" name="Talk" description="Meow, this game is not very good actually" sound="meow">
-            <NewKey key="Cat speech" value="3"/>
+            <NewKey key="Cat speech" value="4"/>
           </Usage>
           <Usage value="4" name="Talk" description="Meow, maybe you should draw a map, with pen and paper, meow" sound="meow">
             <NewKey key="Cat speech" value="0"/>
@@ -79,9 +80,9 @@
         </Usages>
       </Object>
       <Object name="Door" front="False" x="88" y="64" key="Always">
-        <Usages key="Always">
-          <Usage value="0" name="Use" description="The door took you to the entrance" room="entrance" sound="door" front="True">
-          </Usage>
+        <Usages key="egg 3">
+          <Usage value="0" name="Use" description="The door took you to the entrance" room="entrance" sound="door" front="True"/>
+          <Usage value="1" name="Use" description="The door took you to the corridor above the entrance" room="upper entrance" sound="door" front="False"/>
         </Usages>
       </Object>
     </Objects>
@@ -89,16 +90,19 @@
   <Room name="entrance" key="Always">
     <Objects>
       <Object name="Ballroom door" front="False" x="350" y="72" key="Always">
-        <Usages key="Always">
-          <Usage value="0" name="Use" description="The ballroom door took you ... back to the cellar" room="Platos cellar" front="True" sound="door">
-          </Usage>
+        <Usages key="egg 3">
+          <Usage value="0" name="Use" description="The ballroom door took you ... back to the cellar"
+                 room="Platos cellar" front="True" sound="door"/>
+          <Usage value="1" name="Use" description="The ballroom door took you to the ball-room"
+                 room="ball room" front="False" sound="door"/>
         </Usages>
       </Object>
 
       <Object name="library entrance door" front="True" x="78" y="86" key="Always">
         <Usages key="egg 2">
           <Usage value="0" name="Use" description="The door is locked by the yellow magical egg" sound="door"/>
-          <Usage value="1" name="Use" description="The ballroom door took you to ... the shrine of the egg" room="egg room" front="False" sound="door"/>
+          <Usage value="1" name="Use" description="The library door took you to ... the shrine of the egg" room="egg room" front="False" sound="door"/>
+          <Usage value="2" name="Use" description="The library door took you to the library" room="library" front="True" sound="door"/>
         </Usages>
       </Object>
       
@@ -106,12 +110,13 @@
         <Usages key="egg 1">
           <Usage value="0" name="Use" description="The door is locked by the blue magical egg" sound="door"/>
           <Usage value="1" name="Use" description="The kitchen door took you to ... the ball-room" room="ball room" front="True" sound="door"/>
+          <Usage value="2" name="Use" description="The kitchen door took you to the kitchen" room="kitchen" front="False" sound="door"/>
         </Usages>
       </Object>
       <Object name="Exit door" front="True" x="133" y="72" key="Always">
-        <Usages key="Always">
-          <Usage value="0" name="Use" description="The exit door took you to ... the Wizard's bedroom" room="wizards bedroom" front="True" sound="door">
-          </Usage>
+        <Usages key="egg 3">
+          <Usage value="0" name="Use" description="The exit door took you to ... the Wizard's bedroom" room="wizards bedroom" front="True" sound="door"/>
+          <Usage value="1" name="Use" description="The exit door took you out, you win!" win="True" sound="door"/>
         </Usages>
       </Object>
       <Object name="Entrance stairs" front="True" x="322" y="133" key="Always">
@@ -131,8 +136,9 @@
         </Usages>
       </Object>
       <Object name="balcony door" front="True" x="151" y="77" key="Always">
-        <Usages key="Always">
-          <Usage value="0" name="Use" description="The balcony door took you to ... the living room" room="living room" front="True" sound="door">
+        <Usages key="egg 3">
+          <Usage value="0" name="Use" description="The balcony door took you to ... the living room" room="living room" front="True" sound="door"/>
+          <Usage value="1" name="Use" description="The balcony door took you to the balcony" room="balcony" front="True" sound="door">
           </Usage>
         </Usages>
       </Object>
@@ -142,6 +148,7 @@
           <Usage value="1" name="Use" description="The door is locked by the green magical egg" sound="door"/>
           <Usage value="2" name="Use" description="The door is locked by the green magical egg" sound="door"/>
           <Usage value="3" name="Use" description="The egg door took you ... to the kitchen" room="kitchen" front="False" sound="door"/>
+          <Usage value="4" name="Use" description="The egg door took you to the shrine of the egg" room="egg room" front="True" sound="door"/>
         </Usages>
       </Object>
       <Object name="living room door" front="false" x="240" y="107" key="Always">
@@ -150,6 +157,7 @@
           <Usage value="1" name="Use" description="The door is locked by the green magical egg" sound="door"/>
           <Usage value="2" name="Use" description="The door is locked by the green magical egg" sound="door"/>
           <Usage value="3" name="Use" description="The living room door took you ... to the library" room="library" front="True" sound="door"/>
+          <Usage value="4" name="Use" description="The living room door took you to the upper living room corridor" room="corridor" front="False" sound="door"/>
         </Usages>
       </Object>
     </Objects>
@@ -163,12 +171,14 @@
           <Usage value="1" name="Use" description="The door is locked by the green magical egg" sound="door"/>
           <Usage value="2" name="Use" description="The door is locked by the green magical egg" sound="door"/>
           <Usage value="3" name="Use" description="The entrance door took you ... to the dinning room" room="dinning room" front="True" sound="door"/>
+          <Usage value="4" name="Use" description="The entrance door took you to the entrance" room="entrance" front="false" sound="door"/>
         </Usages>
       </Object>
       <Object name="study library door" front="False" x="277" y="129" key="Always">
         <Usages key="egg 1">
           <Usage value="0" name="Use" description="The door is locked by the blue magical egg" sound="door"/>
           <Usage value="1" name="Use" description="The study door surprisingly took you to ... the study" room="study" front="True" sound="door"/>
+          <Usage value="2" name="Use" description="The study door took you to the study" room="study" front="True" sound="door"/>
         </Usages>
       </Object>
     </Objects>
@@ -179,13 +189,15 @@
       <Object name="library study door" front="False" x="130" y="129" key="Always">
         <Usages key="egg 1">
           <Usage value="0" name="Use" description="The door is locked by the blue magical egg" sound="door"/>
-          <Usage value="1" name="Use" description="The study door surprisingly took you to ... the library" room="library" front="True" sound="door"/>
+          <Usage value="1" name="Use" description="The library door surprisingly took you to ... the library" room="library" front="True" sound="door"/>
+          <Usage value="2" name="Use" description="The library door took you to the library" room="library" front="True" sound="door"/>
         </Usages>
       </Object>
       <Object name="ballroom study door" front="True" x="61" y="107" key="Always">
         <Usages key="egg 2">
           <Usage value="0" name="Use" description="The door is locked by the yellow magical egg" sound="door"/>
           <Usage value="1" name="Use" description="The ballroom door took you to ... the dinning room" room="dinning room" front="False" sound="door"/>
+          <Usage value="2" name="Use" description="The ballroom door took you to the ball room" room="ball room" front="True" sound="door"/>
         </Usages>
       </Object>
       <Object name="yellow magic egg" front="True" x="237" y="188" key="egg 2" maxKey="2">
@@ -202,9 +214,9 @@
   <Room name="wizards bedroom" key="Always">
     <Objects>
       <Object name="Door" front="False" x="186" y="106" key="Always">
-        <Usages key="Always">
-          <Usage value="0" name="Use" description="The door took you to the wizard's laboratory" room="wizards laboratory" sound="door" front="True">
-          </Usage>
+        <Usages key="egg 3">
+          <Usage value="0" name="Use" description="The door took you to the wizard's laboratory" room="wizards laboratory" sound="door" front="True"/>
+          <Usage value="1" name="Use" description="The door took you to the corridor above the living room" room="corridor" sound="door" front="True"/>
         </Usages>
       </Object>
       <Object name="tiny gold key" front="True" x="287" y="170" key="egg 0" maxKey="4">
@@ -219,9 +231,9 @@
   <Room name="wizards laboratory" key="Always">
     <Objects>
       <Object name="Door" front="False" x="186" y="106" key="Always">
-        <Usages key="Always">
-          <Usage value="0" name="Use" description="The door took you to the entrance" room="entrance" sound="door" front="False">
-          </Usage>
+        <Usages key="egg 3">
+          <Usage value="0" name="Use" description="The door took you to the entrance" room="entrance" sound="door" front="False"/>
+          <Usage value="1" name="Use" description="The door took you to the corridor above the living room" room="corridor" sound="door" front="False"/>
         </Usages>
       </Object>
     </Objects>
@@ -229,15 +241,14 @@
   <Room name="living room" key="Always">
     <Objects>
       <Object name="dinning room door" front="False" x="192" y="121" key="Always">
-        <Usages key="Always">
-          <Usage value="0" name="Use" description="The dinning room door took you to ... the kitchen" room="kitchen" sound="door" front="True">
-          </Usage>
+        <Usages key="egg 3">
+          <Usage value="0" name="Use" description="The dinning room door took you to ... the kitchen" room="kitchen" sound="door" front="True"/>
+          <Usage value="1" name="Use" description="The dinning room door took you to the dinning room" room="dinning room" sound="door" front="True"/>
         </Usages>
       </Object>
       <Object name="living room stairs" front="True" x="177" y="68" key="Always">
         <Usages key="Always">
-          <Usage value="0" name="Use" description="You walked up the stairs" room="corridor" front="True" sound="stairs">
-          </Usage>
+          <Usage value="0" name="Use" description="You walked up the stairs" room="corridor" front="True" sound="stairs"/>
         </Usages>
       </Object>
     </Objects>
@@ -246,19 +257,26 @@
     <Objects>
       <Object name="upper stairs" front="False" x="145" y="190" key="Always">
         <Usages key="Always">
-          <Usage value="0" name="Use" description="You walked down the stairs" room="living room" front="false" sound="stairs">
-          </Usage>
+          <Usage value="0" name="Use" description="You walked down the stairs" room="living room" front="false" sound="stairs"/>
         </Usages>
       </Object>
       <Object name="laboratory door" front="True" x="151" y="77" key="Always">
         <Usages key="egg 1">
           <Usage value="0" name="Use" description="The door is locked by the blue magical egg" sound="door"/>
           <Usage value="1" name="Use" description="The laboratory door took you to ... the entrance" room="entrance" front="True" sound="door"/>
+          <Usage value="2" name="Use" description="The laboratory door took you to the laboratory" room="wizards laboratory" front="True" sound="door"/>
         </Usages>
       </Object>
       <Object name="bedroom door" front="false" x="321" y="77" key="Always">
-        <Usages key="Always">
+        <Usages key="egg 3">
           <Usage value="0" name="Use" description="The bedroom door took you to ... the ball room" room="ball room" front="True" sound="door"/>
+          <Usage value="1" name="Use" description="The bedroom door took you to the wizard's bedroom" room="wizards bedroom" front="True" sound="door"/>
+        </Usages>
+      </Object>
+      <Object name="red egg door" front="True" x="199" y="57" key="Always">
+        <Usages key="egg 3">
+          <Usage value="0" name="Use" description="The door is locked by the red magic egg" sound="door"/>
+          <Usage value="1" name="Use" description="The door took you to the upper entrance" room="upper entrance" front="True" sound="door"/>
         </Usages>
       </Object>
     </Objects>
@@ -267,13 +285,16 @@
   <Room name="kitchen" key="Always">
     <Objects>
       <Object name="cellar door" front="False" x="229" y="109" key="Always">
-        <Usages key="Always">
+        <Usages key="egg 3">
           <Usage value="0" name="Use" description="The cellar door takes you to ... the ball-room" room="ball room" front="False" sound="door"/>
+          <Usage value="1" name="Use" description="The cellar door takes you to the cellar" room="Platos cellar" front="True" sound="door"/>
         </Usages>
       </Object>
+      
       <Object name="dinning room kitchen door" front="False" x="377" y="66" key="Always">
-        <Usages key="Always">
+        <Usages key="egg 3">
           <Usage value="0" name="Use" description="The dinning room door took you ... to the upper living room" room="corridor" front="True" sound="door"/>
+          <Usage value="1" name="Use" description="The dinning room door took you to the dinning room" room="dinning room" front="False" sound="door"/>
         </Usages>
       </Object>
       <Object name="blue magic egg" front="True" x="103" y="168" key="egg 1" maxKey="2">
@@ -290,6 +311,7 @@
           <Usage value="1" name="Use" description="The door is locked by the green magical egg" sound="door"/>
           <Usage value="2" name="Use" description="The door is locked by the green magical egg" sound="door"/>
           <Usage value="3" name="Use" description="The entrance door took you ... to the upper entrance corridor" room="upper entrance" front="False" sound="door"/>
+          <Usage value="4" name="Use" description="The entrance door took you to the entrance" room="entrance" front="True" sound="door"/>
         </Usages>
       </Object>
       
@@ -299,19 +321,22 @@
   <Room name="ball room" key="Always">
     <Objects>
       <Object name="dinning room ball room door" front="False" x="128" y="67" key="Always">
-        <Usages key="Always">
+        <Usages key="egg 3">
           <Usage value="0" name="Use" description="The dinning room door took you ... to the dining room (wow)" room="dinning room" front="True" sound="door"/>
+          <Usage value="1" name="Use" description="The dinning room door took you to the dining room" room="dinning room" front="False" sound="door"/>
         </Usages>
       </Object>
       <Object name="entry door" front="True" x="248" y="94" key="Always">
-        <Usages key="Always">
+        <Usages key="egg 3">
           <Usage value="0" name="Use" description="The entrance door took you ... to the upper entrance corridor" room="upper entrance" front="False" sound="door"/>
+          <Usage value="1" name="Use" description="The entrance door took you to the entrance" room="entrance" front="True" sound="door"/>
         </Usages>
       </Object>
       <Object name="study ballroom door" front="False" x="334" y="65" key="Always">
         <Usages key="egg 1">
           <Usage value="0" name="Use" description="The door is locked by the blue magical egg" sound="door"/>
           <Usage value="1" name="Use" description="The study door took you to ... the corridor above the living room" room="corridor" front="false" sound="door"/>
+          <Usage value="2" name="Use" description="The study door took you to the study" room="study" front="false" sound="door"/>
         </Usages>
       </Object>
     </Objects>
@@ -320,14 +345,16 @@
   <Room name="dinning room" key="Always">
     <Objects>
       <Object name="kitchen dinning room door" front="False" x="133" y="133" key="Always">
-        <Usages key="Always">
-          <Usage value="0" name="Use" description="The kitchen door took you ... to the kitchen room (wow)" room="kitchen" front="True" sound="door"/>
+        <Usages key="egg 3">
+          <Usage value="0" name="Use" description="The kitchen door took you ... to the kitchen (wow)" room="kitchen" front="True" sound="door"/>
+          <Usage value="1" name="Use" description="The kitchen door took you to the kitchen" room="kitchen" front="True" sound="door"/>
         </Usages>
       </Object>
       <Object name="ballroom dinning room door" front="True" x="394" y="100" key="Always">
         <Usages key="egg 2">
           <Usage value="0" name="Use" description="The door is locked by the yellow magical egg" sound="door"/>
           <Usage value="1" name="Use" description="The ballroom door took you to ... the entrance" room="entrance" front="False" sound="door"/>
+          <Usage value="2" name="Use" description="The ballroom door took you to the ball room" room="ball room" front="True" sound="door"/>
         </Usages>
       </Object>
       <Object name="living room door" front="False" x="281" y="123" key="Always">
@@ -336,6 +363,7 @@
           <Usage value="1" name="Use" description="The door is locked by the green magical egg" sound="door"/>
           <Usage value="2" name="Use" description="The door is locked by the green magical egg" sound="door"/>
           <Usage value="3" name="Use" description="The living room door took you ... to the upper entrance" room="upper entrance" front="True" sound="door"/>
+          <Usage value="4" name="Use" description="The living room door took you ... to the living room" room="living room" front="True" sound="door"/>
         </Usages>
       </Object>
     </Objects>
@@ -346,13 +374,18 @@
       <Object name="egg room door" front="False" x="47" y="117" key="Always">
         <Usages key="egg 2">
           <Usage value="0" name="Use" description="The door is locked by the yellow magical egg" sound="door"/>
-          <Usage value="1" name="Use" description="The ballroom door took you to ... the study" room="study" front="False" sound="door"/>
+          <Usage value="1" name="Use" description="The door took you to ... the study" room="study" front="False" sound="door"/>
+          <Usage value="2" name="Use" description="The door took you to the upper entrance" room="upper entrance" front="False" sound="door"/>
         </Usages>
       </Object>
       <Object name="red magic egg" front="True" x="223" y="175" key="egg 3" maxKey="2">
         <Usages key="egg 3">
           <Usage value="0" name="Take" description="All eggs have been smashed, the spell is broken" sound="crack">
+            <NewKey key="egg 0" value="4"/>
+            <NewKey key="egg 1" value="2"/>
+            <NewKey key="egg 2" value="2"/>
             <NewKey key="egg 3" value="1"/>
+            <NewKey key="abe away" value="4"/>
           </Usage>
         </Usages>
       </Object>
